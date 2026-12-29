@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f5ef">
-  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/images/favicon.png">
   <meta name="description" content="Explore Routes 2 Relax Kashmir couple and group tours, including a five-person group package and a girls-only Keran Valley trip.">
   <title>Kashmir Packages &amp; Itineraries — Routes 2 Relax</title>
   <link rel="canonical" href="https://routes2relax.com/packages.html">
@@ -34,153 +34,19 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/floating-contact.css">
-  <link rel="stylesheet" href="assets/icons.css">
+  <link rel="stylesheet" href="assets/css/floating-contact.css">
+  <link rel="stylesheet" href="assets/css/icons.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css">
-  <link rel="stylesheet" href="assets/boxicons.css">
-  <style>
-    :root {
-      --ink: #173b39;
-      --deep: #102c2a;
-      --green: #245c53;
-      --soft-green: #e6eee7;
-      --cream: #f6f5ef;
-      --paper: #fffefa;
-      --muted: #647773;
-      --line: #e1e7df;
-      --gold: #e4b54e;
-      --serif: "Playfair Display", Georgia, serif;
-      --sans: "DM Sans", Arial, sans-serif;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; background: var(--cream); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
-    a { color: inherit; text-decoration: none; }
-    .wrap { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
-    .announcement { padding: 9px 16px; background: var(--deep); color: white; text-align: center; font-size: 11px; letter-spacing: .04em; }
-    .announcement strong { color: #f2ce78; }
-    .site-header { position: sticky; z-index: 5; top: 0; border-bottom: 1px solid #173b3912; background: #f6f5eff2; backdrop-filter: blur(12px); }
-    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    .brand img { display: block; width: 112px; height: 72px; border-radius: 4px; background: white; object-fit: contain; }
-    .nav-links { display: flex; align-items: center; gap: clamp(16px, 3vw, 34px); }
-    .nav-links a { color: #415e59; font-size: 12px; font-weight: 600; }
-    .nav-links a:hover { color: #a56d18; }
-    .button { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; gap: 8px; padding: 0 18px; border: 1px solid transparent; border-radius: 999px; background: var(--green); color: white; font-size: 12px; font-weight: 700; transition: background .2s, transform .2s; }
-    .button:hover { transform: translateY(-2px); background: var(--deep); }
-    .button-light { border-color: #b7c8bc; background: transparent; color: var(--ink); }
-    .button-light:hover { color: white; }
-    .page-hero { position: relative; overflow: hidden; padding: 72px 0 82px; background: linear-gradient(90deg, #102c2adf, #102c2a75), url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=75") center 48% / cover; color: white; }
-    .page-hero .eyebrow, .eyebrow { color: #bb8a2c; font-size: 10px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
-    .page-hero .eyebrow { color: #f2ce78; }
-    .page-hero h1 { max-width: 720px; margin: 12px 0 14px; font-family: var(--serif); font-size: clamp(42px, 7vw, 72px); font-weight: 600; letter-spacing: -.035em; line-height: 1.03; }
-    .page-hero p:last-child { max-width: 560px; margin: 0; color: #f2f4ec; font-size: 14px; line-height: 1.8; }
-    .section { padding: 76px 0; }
-    .section-heading { max-width: 700px; margin: 0 auto 34px; text-align: center; }
-    .section-heading h2 { margin: 8px 0 11px; font-family: var(--serif); font-size: clamp(32px, 4vw, 44px); font-weight: 600; letter-spacing: -.025em; line-height: 1.12; }
-    .section-heading p:last-child { max-width: 540px; margin: auto; color: var(--muted); font-size: 13px; line-height: 1.8; }
-    .featured { display: grid; grid-template-columns: minmax(270px, .75fr) 1.25fr; overflow: hidden; margin-bottom: 25px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); box-shadow: 0 14px 34px #173b3910; }
-    .featured-poster { display: block; width: 100%; height: 100%; min-height: 520px; object-fit: cover; background: #e5eee7; }
-    .featured-copy { align-self: center; padding: 34px clamp(24px, 4vw, 46px); }
-    .featured-copy h2 { margin: 9px 0; font-family: var(--serif); font-size: clamp(30px, 4vw, 43px); line-height: 1.1; }
-    .featured-copy > p:not(.eyebrow) { color: var(--muted); font-size: 13px; line-height: 1.75; }
-    .additional-package { display: grid; grid-template-columns: 220px 1fr; overflow: hidden; margin: 24px 0; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); box-shadow: 0 12px 30px #173b390c; }
-    .additional-poster { display: block; width: 100%; height: 100%; min-height: 330px; object-fit: cover; background: #e5eee7; }
-    .additional-package--poster .additional-poster { min-height: 0; object-fit: contain; }
-    .additional-copy { padding: 25px clamp(20px, 3vw, 34px); }
-    .additional-copy h2 { margin: 6px 0; font-family: var(--serif); font-size: 29px; }
-    .additional-copy > p:not(.eyebrow) { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
-    .additional-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 7px 12px; margin: 12px 0; }
-    .additional-meta strong { color: var(--green); font-family: var(--serif); font-size: 27px; }
-    .additional-meta span { color: var(--muted); font-size: 11px; font-weight: 600; }
-    .additional-inclusions { display: grid; grid-template-columns: 1fr 1fr; gap: 7px 16px; margin: 13px 0; padding: 0; list-style: none; }
-    .additional-inclusions li { color: #49645d; font-size: 10px; line-height: 1.5; }
-    .additional-inclusions li::before { display: inline-block; width: 6px; height: 10px; margin: 0 7px 0 1px; border: solid var(--green); border-width: 0 2px 2px 0; content: ""; transform: rotate(45deg); vertical-align: 1px; }
-    .additional-exclusions { margin: 12px 0 15px; padding: 11px 13px; border-radius: 6px; background: #f7f1e7; color: #705c38; font-size: 10px; line-height: 1.6; }
-    .additional-exclusions strong { color: #534222; }
-    .package-itinerary { margin-top: 17px; border-top: 1px solid var(--line); }
-    .package-itinerary summary { padding: 14px 0 4px; color: var(--green); cursor: pointer; font-size: 12px; font-weight: 700; }
-    .package-itinerary[open] summary { margin-bottom: 5px; }
-    .package-itinerary .day-list { margin-top: 8px; }
-    .package-itinerary .day { grid-template-columns: 58px 1fr; padding: 11px 0; }
-    .package-itinerary .itinerary-note { margin: 10px 0 0; color: var(--muted); font-size: 10px; line-height: 1.6; }
-    .price-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin: 18px 0; }
-    .price { color: var(--green); font-family: var(--serif); font-size: 37px; font-weight: 700; }
-    .price-note { color: var(--muted); font-size: 12px; font-weight: 600; }
-    .route-title { margin: 0 0 9px; color: #49645d; font-size: 11px; font-weight: 700; }
-    .route { display: flex; flex-wrap: wrap; gap: 7px; margin: 0 0 20px; padding: 0; list-style: none; }
-    .route li { padding: 7px 10px; border-radius: 99px; background: var(--soft-green); color: var(--green); font-size: 11px; font-weight: 700; }
-    .includes { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; margin: 0 0 23px; padding: 0; list-style: none; }
-    .includes li { color: #49645d; font-size: 11px; line-height: 1.5; }
-    .includes li::before { display: inline-block; width: 6px; height: 10px; margin: 0 8px 0 1px; border: solid var(--green); border-width: 0 2px 2px 0; content: ""; transform: rotate(45deg); vertical-align: 1px; }
-    .destination-packages { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .destination-package { display: flex; flex-direction: column; padding: 23px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); }
-    .destination-package .eyebrow { margin-bottom: 8px; }
-    .destination-package h3 { margin: 0 0 8px; font-family: var(--serif); font-size: 25px; }
-    .destination-package p { margin: 0 0 15px; color: var(--muted); font-size: 12px; line-height: 1.7; }
-    .destination-package .sample { padding: 13px 0; border-top: 1px solid var(--line); color: #49645d; font-size: 11px; line-height: 1.7; }
-    .destination-package .button { width: 100%; margin-top: auto; }
-    .day-list { border-top: 1px solid var(--line); }
-    .day { display: grid; grid-template-columns: 55px 1fr; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--line); }
-    .day:last-child { border-bottom: 0; }
-    .day-number { color: #a87b23; font-size: 10px; font-weight: 700; letter-spacing: .08em; }
-    .day h4 { margin: 0 0 4px; font-size: 12px; }
-    .day p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.6; }
-    .contact-band { display: flex; align-items: center; justify-content: space-between; gap: 22px; margin: 65px auto; padding: 30px 34px; border-radius: 10px; background: #e5eee7; }
-    .contact-band h2 { margin: 0 0 6px; font-family: var(--serif); font-size: 29px; }
-    .contact-band p { margin: 0; color: var(--muted); font-size: 12px; }
-    .contact-actions { display: flex; flex-wrap: wrap; gap: 10px; }
-    footer { padding: 28px 0; background: var(--deep); color: #d2dcd4; }
-    .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; font-size: 11px; }
-    .footer-logo { display: block; width: 94px; height: 62px; background: white; object-fit: contain; }
-    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
-    .footer-links a:hover { color: #f2ce78; }
-    @media (max-width: 800px) {
-      .featured { grid-template-columns: minmax(230px, .8fr) 1.2fr; }
-      .featured-copy { padding: 24px; }
-      .additional-package { grid-template-columns: 170px 1fr; }
-      .additional-copy { padding: 20px; }
-      .destination-packages { gap: 12px; }
-      .destination-package { padding: 18px; }
-    }
-    @media (max-width: 650px) {
-      .wrap { width: calc(100% - 32px); }
-      .nav { min-height: 66px; flex-wrap: wrap; gap: 7px; }
-      .brand img { width: 92px; height: 62px; }
-      .nav-links { min-width: 0; flex: 1 1 0; flex-wrap: wrap; justify-content: center; gap: 8px; }
-      .nav-links a { font-size: 10px; }
-      .nav .button { min-height: 38px; padding-inline: 12px; font-size: 10px; }
-      .nav > .button:not(.auth-link) { display: none; }
-      .page-hero { padding: 58px 0 64px; }
-      .section { padding: 58px 0; }
-      .featured { grid-template-columns: 1fr; }
-      .featured-poster { width: 100%; height: auto; min-height: 0; max-height: 660px; object-fit: contain; }
-      .featured-copy { padding: 25px 22px; }
-      .additional-package { grid-template-columns: 1fr; }
-      .additional-poster { width: 100%; height: auto; min-height: 0; max-height: 660px; object-fit: contain; }
-      .additional-copy { padding: 23px 20px; }
-      .destination-packages { grid-template-columns: 1fr; }
-      .contact-band { align-items: flex-start; flex-direction: column; margin: 44px auto; padding: 25px 22px; }
-      .footer-row { align-items: flex-start; flex-direction: column; }
-    }
-    @media (max-width: 420px) {
-      .announcement { font-size: 9px; }
-      .nav { gap: 7px; }
-      .nav-links { gap: 8px; }
-      .nav-links a { font-size: 9px; }
-      .nav .button { padding-inline: 9px; font-size: 9px; }
-      .includes { grid-template-columns: 1fr; }
-      .additional-inclusions { grid-template-columns: 1fr; }
-    }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
-  </style>
-  <link rel="stylesheet" href="assets/modern-ui.css">
+  <link rel="stylesheet" href="assets/css/boxicons.css">
+  <link rel="stylesheet" href="assets/css/packages.css">
+  <link rel="stylesheet" href="assets/css/modern-ui.css">
 </head>
 <body>
   <div class="announcement">A little more wonder, a little less planning. <strong>Your Kashmir escape starts here.</strong></div>
   <header class="site-header">
     <div class="wrap nav">
       <a class="brand" href="index.html#home" aria-label="Routes 2 Relax home">
-        <img src="assets/brand-mark.png" alt="Routes 2 Relax — Tours and Travels">
+        <img src="assets/images/brand-mark.png" alt="Routes 2 Relax — Tours and Travels">
       </a>
       <nav class="nav-links" aria-label="Main navigation">
         <a href="index.html#home">Home</a>
@@ -190,7 +56,7 @@
         <a href="contact.html">Contact</a>
       </nav>
       <a class="button auth-link" data-auth-trigger href="index.html#login">Login</a>
-      <a class="button" href="#contact">Plan your trip <svg class="site-icon site-icon--arrow" aria-hidden="true" focusable="false"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+      <a class="button" href="#contact">Plan your trip <svg class="site-icon site-icon--arrow" aria-hidden="true" focusable="false"><use href="assets/images/icons.svg#arrow-up-right"></use></svg></a>
     </div>
   </header>
 
@@ -214,7 +80,7 @@
         <article class="featured" id="kashmir-4n5d">
           <img
             class="featured-poster"
-            src="assets/kashmir-4-nights-5-days-poster-optimized.jpg"
+            src="assets/images/kashmir-4-nights-5-days-poster-optimized.jpg"
             width="768"
             height="1152"
             loading="lazy"
@@ -239,14 +105,14 @@
               </div>
               <p class="itinerary-note">Sample flow only. Final routing and overnight stays are confirmed with you before travel.</p>
             </details>
-            <a class="button" href="contact.html?package=kashmir-4n5d#contact-form">Enquire about this package <svg class="site-icon site-icon--arrow" aria-hidden="true" focusable="false"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="button" href="contact.html?package=kashmir-4n5d#contact-form">Enquire about this package <svg class="site-icon site-icon--arrow" aria-hidden="true" focusable="false"><use href="assets/images/icons.svg#arrow-up-right"></use></svg></a>
           </div>
         </article>
 
         <article class="additional-package" id="kashmir-3n4d">
           <img
             class="additional-poster"
-            src="assets/kashmir-3-nights-4-days-poster-optimized.jpg"
+            src="assets/images/kashmir-3-nights-4-days-poster-optimized.jpg"
             width="768"
             height="1121"
             loading="lazy"
@@ -278,14 +144,14 @@
                 <div class="day"><span class="day-number">DAY 04</span><div><h4>Departure</h4><p>Breakfast, hotel checkout and transfer to Srinagar Airport or railway station.</p></div></div>
               </div>
             </details>
-            <a class="button" href="contact.html?package=kashmir-3n4d#contact-form">Enquire about this package <svg class="site-icon site-icon--arrow" aria-hidden="true" focusable="false"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="button" href="contact.html?package=kashmir-3n4d#contact-form">Enquire about this package <svg class="site-icon site-icon--arrow" aria-hidden="true" focusable="false"><use href="assets/images/icons.svg#arrow-up-right"></use></svg></a>
           </div>
         </article>
 
         <article class="additional-package additional-package--poster" id="kashmir-5n6d">
           <img
             class="additional-poster"
-            src="assets/kashmir-28000-couple-poster-optimized.jpg"
+            src="assets/images/kashmir-28000-couple-poster-optimized.jpg"
             width="339"
             height="601"
             loading="lazy"
@@ -318,14 +184,14 @@
               </div>
               <p class="itinerary-note">Sample outline. Confirm the final stay split and sightseeing while enquiring.</p>
             </details>
-            <a class="button" href="contact.html?package=kashmir-5n6d#contact-form">Enquire about this tour <svg class="site-icon site-icon--arrow" aria-hidden="true" focusable="false"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="button" href="contact.html?package=kashmir-5n6d#contact-form">Enquire about this tour <svg class="site-icon site-icon--arrow" aria-hidden="true" focusable="false"><use href="assets/images/icons.svg#arrow-up-right"></use></svg></a>
           </div>
         </article>
 
         <article class="additional-package" id="kashmir-group-5">
           <img
             class="additional-poster"
-            src="assets/kashmir-5-people-group-tour-optimized.jpg"
+            src="assets/images/kashmir-5-people-group-tour-optimized.jpg"
             width="480"
             height="599"
             loading="lazy"
@@ -350,14 +216,14 @@
               <summary>Trip duration and itinerary</summary>
               <p class="itinerary-note">The poster names Srinagar, Pahalgam and Gulmarg stays but does not state the number of days or route order. Share your dates to request a confirmed itinerary and stay split.</p>
             </details>
-            <a class="button" href="contact.html?package=kashmir-group-5#contact-form">Enquire about this group tour <svg class="site-icon site-icon--arrow" aria-hidden="true" focusable="false"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="button" href="contact.html?package=kashmir-group-5#contact-form">Enquire about this group tour <svg class="site-icon site-icon--arrow" aria-hidden="true" focusable="false"><use href="assets/images/icons.svg#arrow-up-right"></use></svg></a>
           </div>
         </article>
 
         <article class="additional-package" id="keran-girls-only">
           <img
             class="additional-poster"
-            src="assets/keran-valley-girls-only-tour-optimized.jpg"
+            src="assets/images/keran-valley-girls-only-tour-optimized.jpg"
             width="338"
             height="504"
             loading="lazy"
@@ -382,11 +248,11 @@
               <summary>Request a Keran Valley itinerary</summary>
               <p class="itinerary-note">A day-by-day itinerary depends on your dates and trip length. We’ll confirm the route, stays, transport and included activities with you before booking.</p>
             </details>
-            <a class="button" href="contact.html?package=keran-girls-only#contact-form">Enquire about the girls’ trip <svg class="site-icon site-icon--arrow" aria-hidden="true" focusable="false"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+            <a class="button" href="contact.html?package=keran-girls-only#contact-form">Enquire about the girls’ trip <svg class="site-icon site-icon--arrow" aria-hidden="true" focusable="false"><use href="assets/images/icons.svg#arrow-up-right"></use></svg></a>
           </div>
         </article>
 
-        <div class="section-heading" style="margin-top:62px">
+        <div class="section-heading section-heading--spaced">
           <p class="eyebrow">Go deeper in one place</p>
           <h2>Destination escapes</h2>
           <p>Flexible stays with a suggested focus for your time there. Ask us for dates, duration and a custom quote.</p>
@@ -430,7 +296,7 @@
 
   <footer>
     <div class="wrap footer-row">
-      <a href="index.html#home" aria-label="Routes 2 Relax home"><img class="footer-logo" src="assets/brand-mark.png" alt="Routes 2 Relax"></a>
+      <a href="index.html#home" aria-label="Routes 2 Relax home"><img class="footer-logo" src="assets/images/brand-mark.png" alt="Routes 2 Relax"></a>
       <nav class="footer-links" aria-label="Footer navigation">
         <a href="index.html#home">Home</a>
         <a href="#packages">Packages</a>
@@ -454,7 +320,7 @@
     </button>
   </div>
   <dialog class="r2r-callback-dialog" id="r2r-callback-dialog" aria-labelledby="r2r-callback-title" aria-describedby="r2r-callback-description">
-    <button class="r2r-callback-dialog__close" type="button" aria-label="Close callback form"><svg class="site-icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#close"></use></svg></button>
+    <button class="r2r-callback-dialog__close" type="button" aria-label="Close callback form"><svg class="site-icon" aria-hidden="true" focusable="false"><use href="assets/images/icons.svg#close"></use></svg></button>
     <p class="r2r-callback-dialog__eyebrow">Talk to our team</p>
     <h2 id="r2r-callback-title">Get a callback</h2>
     <p class="r2r-callback-dialog__intro" id="r2r-callback-description">Leave your contact details and our team will follow up by phone.</p>
@@ -485,10 +351,10 @@
     <p class="r2r-callback-dialog__status" role="status" aria-live="polite"></p>
     <p class="r2r-callback-dialog__note">Your details are saved so our team can follow up on your request.</p>
   </dialog>
-  <script src="assets/input-safety.js" defer></script>
-  <script src="assets/floating-contact.js" defer></script>
+  <script src="assets/js/input-safety.js" defer></script>
+  <script src="assets/js/floating-contact.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
-  <script src="assets/supabase-config.js" defer></script>
-  <script src="assets/auth.js" defer></script>
+  <script src="assets/js/supabase-config.js" defer></script>
+  <script src="assets/js/auth.js" defer></script>
 </body>
 </html>
