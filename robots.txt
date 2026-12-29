@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://routes2relax.com/sitemap.xml

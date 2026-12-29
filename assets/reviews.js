@@ -18,6 +18,7 @@
   const myFeedbackList = document.getElementById("my-feedback-list");
   const myFeedbackEmpty = document.getElementById("my-feedback-empty");
   const myFeedbackStatus = document.getElementById("my-feedback-status");
+  const publicReviewLimit = 50;
   const hasForm = Boolean(form);
   const sliderElements = [
     emptyMessage,
@@ -137,29 +138,20 @@
   }
 
   async function loadApprovedReviews(client) {
-    const pageSize = 500;
-    const reviews = [];
+    const result = await client
+      .from("reviews")
+      .select("id, rating, package_name, feedback, display_name, created_at")
+      .eq("approved", true)
+      .order("rating", { ascending: false })
+      .order("created_at", { ascending: false })
+      .order("id", { ascending: true })
+      .limit(publicReviewLimit);
 
-    for (let offset = 0; ; offset += pageSize) {
-      const result = await client
-        .from("reviews")
-        .select("id, rating, package_name, feedback, display_name, created_at")
-        .eq("approved", true)
-        .order("rating", { ascending: false })
-        .order("created_at", { ascending: false })
-        .order("id", { ascending: true })
-        .range(offset, offset + pageSize - 1);
-
-      if (result.error) {
-        throw result.error;
-      }
-
-      const page = result.data || [];
-      reviews.push.apply(reviews, page);
-      if (page.length < pageSize) {
-        return reviews;
-      }
+    if (result.error) {
+      throw result.error;
     }
+
+    return result.data || [];
   }
 
   function renderMyFeedback(reviews) {

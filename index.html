@@ -7,7 +7,59 @@
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
   <meta name="description" content="Explore Kashmir with Routes 2 Relax: a 4-night, 5-day couple tour covering Sonmarg, Gulmarg, Pahalgam and Srinagar for ₹35,000.">
   <title>Routes 2 Relax — Kashmir, at your own pace</title>
+  <link rel="canonical" href="https://routes2relax.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Routes 2 Relax">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="Routes 2 Relax — Kashmir, at your own pace">
+  <meta property="og:description" content="Explore Kashmir with Routes 2 Relax: a 4-night, 5-day couple tour covering Sonmarg, Gulmarg, Pahalgam and Srinagar for ₹35,000.">
+  <meta property="og:url" content="https://routes2relax.com/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=80">
+  <meta property="og:image:alt" content="Mountain scenery in Kashmir">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Routes 2 Relax — Kashmir, at your own pace">
+  <meta name="twitter:description" content="Explore Kashmir with Routes 2 Relax: a 4-night, 5-day couple tour covering Sonmarg, Gulmarg, Pahalgam and Srinagar for ₹35,000.">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=80">
+  <meta name="twitter:image:alt" content="Mountain scenery in Kashmir">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TravelAgency",
+      "name": "Routes 2 Relax",
+      "url": "https://routes2relax.com/",
+      "logo": "https://routes2relax.com/assets/brand-mark.png",
+      "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&h=630&q=80",
+      "telephone": "+91 95962 61463",
+      "email": "info@routestorelax.in",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Wani Complex, Mirwaiz Lane, Hazratbal",
+        "addressLocality": "Srinagar",
+        "addressRegion": "Jammu and Kashmir",
+        "postalCode": "190006",
+        "addressCountry": "IN"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Jammu and Kashmir"
+      },
+      "sameAs": [
+        "https://www.instagram.com/routes_2_relax_kashmir",
+        "https://www.facebook.com/Routes2Relax",
+        "https://www.youtube.com/Routes2Relax"
+      ]
+    }
+  </script>
   <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&amp;fit=crop&amp;w=1600&amp;q=75" fetchpriority="high">
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+  </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W4PTDCL8"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
@@ -121,7 +173,7 @@
       position: absolute;
       z-index: -2;
       inset: 0;
-      background: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=2200&q=85") center 48% / cover no-repeat;
+      background: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=75") center 48% / cover no-repeat;
       content: "";
       transform: scale(1.02);
     }
@@ -207,20 +259,9 @@
       background: #b7c8c0;
       isolation: isolate;
     }
-    .destination-card::before {
-      position: absolute;
-      z-index: -2;
-      inset: 0;
-      background-position: center;
-      background-size: cover;
-      content: "";
-      transition: transform .55s;
-    }
-    .destination-card:hover::before { transform: scale(1.05); }
+    .destination-image { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .55s; }
+    .destination-card:hover .destination-image { transform: scale(1.05); }
     .destination-card::after { position: absolute; z-index: -1; inset: 0; background: linear-gradient(0deg, rgba(10, 34, 32, .8), transparent 65%); content: ""; }
-    .srinagar::before { background-image: url("https://images.unsplash.com/photo-1566837497312-7be7830ae9b1?auto=format&fit=crop&w=900&q=82"); }
-    .gulmarg::before { background-image: url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=82"); }
-    .pahalgam::before { background-image: url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=82"); }
     .destination-copy { padding: 27px; color: white; }
     .destination-copy span { color: #f1cf80; font-size: 10px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
     .destination-copy h3 { margin: 7px 0 7px; font-size: 30px; }
@@ -246,10 +287,7 @@
     .featured-details .button { min-width: 220px; }
     .package-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
     .package-card { overflow: hidden; border: 1px solid #dce5dc; border-radius: 10px; background: var(--paper); box-shadow: 0 12px 30px #173b390c; }
-    .package-image { height: 220px; background-position: center; background-size: cover; }
-    .package-image--srinagar { background-image: url("https://images.unsplash.com/photo-1566837497312-7be7830ae9b1?auto=format&fit=crop&w=900&q=82"); }
-    .package-image--gulmarg { background-image: url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=82"); }
-    .package-image--pahalgam { background-image: url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=82"); }
+    .package-image { display: block; width: 100%; height: 220px; object-fit: cover; object-position: center; background: #dce9e8; }
     .package-card-body { padding: 22px; }
     .package-label { color: #9c7525; font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
     .package-card h3 { margin: 7px 0 9px; font-size: 25px; }
@@ -260,8 +298,39 @@
     .package-offer-copy { display: flex; align-items: center; gap: 18px; }
     .package-offer h3 { margin: 0 0 4px; font-family: var(--sans); font-size: 15px; }
     .package-offer p { margin: 0; color: #ccdad0; font-size: 11px; line-height: 1.6; }
+    .active-offer-label { display: block; margin-bottom: 6px; color: #f2ce78; font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
     .package-offer-price { flex-shrink: 0; color: #f2ce78; font-family: var(--serif); font-size: 24px; }
     .package-offer-price small { display: block; margin-top: 2px; color: #d4dfd6; font-family: var(--sans); font-size: 10px; text-align: right; }
+    .offers-status { margin: 18px 0 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
+    .offers-status:empty { display: none; }
+    .offers-dialog { width: min(760px, calc(100% - 32px)); max-height: min(88vh, 780px); overflow-y: auto; margin: auto; padding: clamp(20px, 4vw, 34px); border: 1px solid var(--line); border-radius: 12px; background: var(--paper); color: var(--ink); box-shadow: 0 24px 70px #102c2a35; }
+    .offers-dialog::backdrop { background: #102c2acc; backdrop-filter: blur(4px); }
+    .offers-dialog-heading { position: relative; padding-right: 42px; }
+    .offers-dialog-heading .eyebrow { margin-bottom: 8px; color: #9c7525; }
+    .offers-dialog-heading h2 { margin-bottom: 8px; font-size: clamp(28px, 4vw, 38px); }
+    .offers-dialog-heading > p:last-child { color: var(--muted); font-size: 12px; line-height: 1.6; }
+    .offers-dialog-close { position: absolute; top: 0; right: 0; display: grid; width: 36px; height: 36px; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: transparent; color: var(--ink); cursor: pointer; font-size: 20px; }
+    .offers-dialog .package-offers { grid-template-columns: 1fr; margin-top: 12px; }
+    .offers-dialog .package-offer { margin: 0; }
+    .offer-marquee { display: flex; align-items: center; gap: 20px; padding: 11px max(24px, calc((100vw - 1160px) / 2)); background: var(--ink-deep); color: white; }
+    #offer-marquee[hidden] { display: none; }
+    .offer-marquee__label { flex: 0 0 auto; color: #f2ce78; font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .offer-marquee__viewport { min-width: 0; flex: 1; overflow: hidden; }
+    .offer-marquee__track { display: flex; width: max-content; animation: offer-marquee-scroll var(--offer-marquee-duration, 34s) linear infinite; }
+    .offer-marquee__content { display: flex; flex: 0 0 auto; align-items: center; gap: 38px; padding-right: 38px; }
+    .offer-marquee__content span { position: relative; color: #f5f4e9; font-size: 11px; font-weight: 600; white-space: nowrap; }
+    .offer-marquee__content span::before { display: inline-block; width: 6px; height: 6px; margin: 0 11px 1px 0; border-radius: 50%; background: #f2ce78; content: ""; }
+    .offer-marquee__controls { display: flex; flex: 0 0 auto; align-items: center; gap: 13px; }
+    .offer-marquee__controls a { color: #f5d992; font-size: 10px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+    .offer-marquee__toggle { padding: 5px 9px; border: 1px solid #ffffff65; border-radius: 999px; background: transparent; color: white; cursor: pointer; font-size: 10px; }
+    .offer-marquee:hover .offer-marquee__track, .offer-marquee:focus-within .offer-marquee__track, .offer-marquee.is-paused .offer-marquee__track { animation-play-state: paused; }
+    @keyframes offer-marquee-scroll { to { transform: translateX(-50%); } }
+    @media (prefers-reduced-motion: reduce) {
+      .offer-marquee__viewport { overflow-x: auto; }
+      .offer-marquee__track { width: auto; animation: none; transform: none; }
+      .offer-marquee__content[aria-hidden="true"] { display: none; }
+      .offer-marquee__toggle { display: none; }
+    }
     .package-offer .button { flex-shrink: 0; background: #f2ce78; color: var(--ink-deep); }
     .package-offer .button:hover { background: white; }
     .package-offers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 27px; }
@@ -307,6 +376,9 @@
     .review-controls button:disabled { cursor: default; opacity: .5; }
     .review-position { color: #d3ded5; font-size: 10px; }
     .review-load-status { margin: 0 0 16px; color: #f2ce78; font-size: 10px; line-height: 1.55; }
+    .offer-highlight { margin: 0 0 9px; color: #f2ce78; font-size: 16px; font-weight: 700; }
+    .offer-price { margin: 0 0 8px; color: white; font-family: var(--serif); font-size: 19px; font-weight: 600; }
+    .offer-expiry { margin: 0 0 14px; color: #d3ded5; font-size: 10px; }
     .auth-dialog { position: fixed; width: min(440px, calc(100% - 32px)); max-height: min(86vh, 680px); margin: auto; padding: 32px; border: 1px solid #dce5dc; border-radius: 12px; background: var(--paper); color: var(--ink); box-shadow: 0 24px 70px #102c2a35; }
     .auth-dialog::backdrop { background: #102c2acc; backdrop-filter: blur(4px); }
     .auth-dialog h2 { margin: 6px 0 10px; font-family: var(--serif); font-size: 28px; }
@@ -549,6 +621,20 @@
     </div>
   </header>
 
+  <section class="offer-marquee" id="offer-marquee" aria-label="Current limited-time offers" hidden>
+    <span class="offer-marquee__label">Limited-time offers</span>
+    <div class="offer-marquee__viewport">
+      <div class="offer-marquee__track" id="offer-marquee-track" aria-live="off">
+        <div class="offer-marquee__content" id="offer-marquee-content" role="list"></div>
+        <div class="offer-marquee__content" id="offer-marquee-duplicate" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="offer-marquee__controls">
+      <a href="#limited-time-offers">View offers</a>
+      <button class="offer-marquee__toggle" id="offer-marquee-toggle" type="button" aria-pressed="false">Pause</button>
+    </div>
+  </section>
+
   <main>
     <section class="hero" id="home">
       <div class="wrap">
@@ -582,12 +668,15 @@
         </div>
         <div class="destinations">
           <article class="destination-card srinagar">
+            <img class="destination-image" src="https://images.unsplash.com/photo-1566837497312-7be7830ae9b1?auto=format&amp;fit=crop&amp;w=800&amp;q=75" alt="" aria-hidden="true" loading="lazy" decoding="async">
             <div class="destination-copy"><span>Lake life &amp; old-world charm</span><h3>Srinagar</h3><p>Drift across Dal Lake and settle into the rhythm of the city.</p></div>
           </article>
           <article class="destination-card gulmarg">
+            <img class="destination-image" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&amp;fit=crop&amp;w=800&amp;q=75" alt="" aria-hidden="true" loading="lazy" decoding="async">
             <div class="destination-copy"><span>Alpine air &amp; open skies</span><h3>Gulmarg</h3><p>Take in sweeping meadows, tall pines and snow-capped views.</p></div>
           </article>
           <article class="destination-card pahalgam">
+            <img class="destination-image" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=800&amp;q=75" alt="" aria-hidden="true" loading="lazy" decoding="async">
             <div class="destination-copy"><span>Riverside calm &amp; green valleys</span><h3>Pahalgam</h3><p>Slow down beside the river and wander through the valley.</p></div>
           </article>
         </div>
@@ -604,7 +693,11 @@
         <article class="featured-package" aria-labelledby="featured-package-title">
           <img
             class="featured-poster"
-            src="assets/kashmir-4-nights-5-days-poster.jpeg"
+            src="assets/kashmir-4-nights-5-days-poster-optimized.jpg"
+            width="768"
+            height="1152"
+            loading="lazy"
+            decoding="async"
             alt="Kashmir tour poster: 4 nights and 5 days for ₹35,000 per couple, visiting Sonmarg, Gulmarg, Pahalgam and Srinagar."
           >
           <div class="featured-details">
@@ -633,7 +726,7 @@
         </article>
         <div class="package-cards">
           <article class="package-card">
-            <div class="package-image package-image--srinagar" role="img" aria-label="Dal Lake and Srinagar"></div>
+            <img class="package-image package-image--srinagar" src="https://images.unsplash.com/photo-1566837497312-7be7830ae9b1?auto=format&amp;fit=crop&amp;w=800&amp;q=75" alt="Dal Lake and Srinagar" width="800" height="500" loading="lazy" decoding="async">
             <div class="package-card-body">
               <span class="package-label">Lake &amp; garden retreat</span>
               <h3>Srinagar Escape</h3>
@@ -643,7 +736,7 @@
             </div>
           </article>
           <article class="package-card">
-            <div class="package-image package-image--gulmarg" role="img" aria-label="Snowy mountain scenery in Gulmarg"></div>
+            <img class="package-image package-image--gulmarg" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&amp;fit=crop&amp;w=800&amp;q=75" alt="Snowy mountain scenery in Gulmarg" width="800" height="500" loading="lazy" decoding="async">
             <div class="package-card-body">
               <span class="package-label">Meadows &amp; mountain air</span>
               <h3>Gulmarg Escape</h3>
@@ -653,7 +746,7 @@
             </div>
           </article>
           <article class="package-card">
-            <div class="package-image package-image--pahalgam" role="img" aria-label="A peaceful river valley in Pahalgam"></div>
+            <img class="package-image package-image--pahalgam" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=800&amp;q=75" alt="A peaceful river valley in Pahalgam" width="800" height="500" loading="lazy" decoding="async">
             <div class="package-card-body">
               <span class="package-label">Riverside valley break</span>
               <h3>Pahalgam Escape</h3>
@@ -666,7 +759,7 @@
         <div class="package-offers">
           <div class="package-offer">
             <div class="package-offer-copy">
-              <img class="offer-poster-thumb" src="assets/kashmir-3-nights-4-days-poster.jpeg" alt="">
+              <img class="offer-poster-thumb" src="assets/kashmir-3-nights-4-days-poster-optimized.jpg" width="768" height="1121" alt="" loading="lazy" decoding="async">
               <div>
                 <h3>Kashmir Couple Tour · 3 nights / 4 days</h3>
                 <p>Srinagar, Gulmarg and Pahalgam, with hotel stay, private transfers, meals and sightseeing.</p>
@@ -679,7 +772,7 @@
           </div>
           <div class="package-offer">
             <div class="package-offer-copy">
-              <img class="offer-poster-thumb offer-poster-thumb--portrait" src="assets/kashmir-28000-couple-poster.png" alt="">
+              <img class="offer-poster-thumb offer-poster-thumb--portrait" src="assets/kashmir-28000-couple-poster-optimized.jpg" width="339" height="601" alt="" loading="lazy" decoding="async">
               <div>
                 <h3>Kashmir Getaway · 5 nights / 6 days</h3>
                 <p>Srinagar, Gulmarg, Pahalgam and Sonamarg, with accommodation including a houseboat stay, meals, sightseeing, transfers, taxes and permits.</p>
@@ -692,7 +785,7 @@
           </div>
           <div class="package-offer">
             <div class="package-offer-copy">
-              <img class="offer-poster-thumb" src="assets/kashmir-5-people-group-tour.png" alt="">
+              <img class="offer-poster-thumb" src="assets/kashmir-5-people-group-tour-optimized.jpg" width="480" height="599" alt="" loading="lazy" decoding="async">
               <div>
                 <h3>Kashmir Group Tour · for 5 people</h3>
                 <p>Srinagar hotel and houseboat, Pahalgam and Gulmarg hotel stays, travel support, sightseeing and meals. Duration to be confirmed.</p>
@@ -705,7 +798,7 @@
           </div>
           <div class="package-offer">
             <div class="package-offer-copy">
-              <img class="offer-poster-thumb" src="assets/keran-valley-girls-only-tour.png" alt="">
+              <img class="offer-poster-thumb" src="assets/keran-valley-girls-only-tour-optimized.jpg" width="338" height="504" alt="" loading="lazy" decoding="async">
               <div>
                 <h3>Girls-only Keran Valley Trip</h3>
                 <p>Scenic photo stops, picnic time and group bonding in Keran Valley. Dates, duration and quote on request.</p>
@@ -716,6 +809,37 @@
               <button class="button open-enquiry" type="button" data-package="keran-girls-only">Enquire about girls’ trip <svg class="site-icon site-icon--arrow" aria-hidden="true" focusable="false"><use href="assets/icons.svg#arrow-up-right"></use></svg></button>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section feedback-section" id="limited-time-offers" aria-labelledby="offers-heading" hidden>
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Special offers</p>
+          <h2 id="offers-heading">Limited-time offers</h2>
+          <p>Offers currently available for your Kashmir trip.</p>
+        </div>
+        <div class="feedback-grid">
+          <aside class="feedback-message" id="offer-slider" role="region" aria-roledescription="carousel" aria-label="Limited-time offers">
+            <p class="eyebrow">Limited-time offers</p>
+            <p id="offers-status" class="review-load-status" role="status" aria-live="polite"></p>
+            <article class="review-slide" id="offer-slide" aria-live="polite" hidden>
+              <h3 class="offer-slide-title" id="offer-title"></h3>
+              <p class="offer-highlight" id="offer-label"></p>
+              <p class="review-comment" id="offer-description"></p>
+              <p class="offer-price" id="offer-price"></p>
+              <p class="offer-expiry" id="offer-expiry"></p>
+              <a class="button" href="contact.html#contact-form">Enquire about this offer</a>
+            </article>
+            <div class="review-controls" id="offer-controls" aria-label="Offer carousel controls" hidden>
+              <button type="button" id="offer-previous" aria-label="Show previous offer">Previous</button>
+              <span class="review-position" id="offer-position" aria-live="polite"></span>
+              <button type="button" id="offer-next" aria-label="Show next offer">Next</button>
+              <button type="button" id="offer-autoplay-toggle" aria-pressed="false">Pause auto-play</button>
+            </div>
+            <p class="feedback-disclosure">Offer availability is limited to the dates shown.</p>
+          </aside>
         </div>
       </div>
     </section>
@@ -766,6 +890,16 @@
       </div>
     </section>
   </main>
+
+  <dialog class="offers-dialog" id="offers-dialog" aria-labelledby="offers-dialog-title" aria-describedby="offers-dialog-description">
+    <div class="offers-dialog-heading">
+      <button class="offers-dialog-close" id="offers-dialog-close" type="button" aria-label="Close limited-time offers">×</button>
+      <p class="eyebrow">Special offers</p>
+      <h2 id="offers-dialog-title">Limited-time offers</h2>
+      <p id="offers-dialog-description">These offers are available for a limited time. Contact us to plan your trip.</p>
+    </div>
+    <div class="package-offers" id="popup-offers"></div>
+  </dialog>
 
   <footer>
     <div class="wrap">
@@ -1068,10 +1202,12 @@
     <p class="r2r-callback-dialog__status" role="status" aria-live="polite"></p>
     <p class="r2r-callback-dialog__note">Your details are saved so our team can follow up on your request.</p>
   </dialog>
+  <script src="assets/input-safety.js" defer></script>
   <script src="assets/floating-contact.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
   <script src="assets/supabase-config.js" defer></script>
   <script src="assets/auth.js" defer></script>
   <script src="assets/reviews.js" defer></script>
+  <script src="assets/offers.js" defer></script>
 </body>
 </html>
