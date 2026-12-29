@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <g id="snowflake" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3">
+      <path d="M16 2v28M3.9 9l24.2 14M3.9 23 28.1 9"/>
+      <path d="m16 8-4 4m4-4 4 4m-4 8-4 4m4-4 4 4"/>
+      <path d="m10.8 13-5.5.2m5.5-.2-1.6-5.2m10 11.9 5.5-.2m-5.5.2 1.6 5.2"/>
+      <path d="m10.8 19-5.5-.2m5.5.2-1.6 5.2m10-11.9 5.5.2m-5.5-.2 1.6-5.2"/>
+    </g>
+  </defs>
+  <use href="#snowflake" transform="translate(28 24) scale(.45)" opacity=".74"/>
+  <use href="#snowflake" transform="translate(104 78) scale(.38)" opacity=".62"/>
+  <use href="#snowflake" transform="translate(236 48) scale(.42)" opacity=".7"/>
+  <use href="#snowflake" transform="translate(177 152) scale(.5)" opacity=".76"/>
+  <use href="#snowflake" transform="translate(48 220) scale(.38)" opacity=".6"/>
+  <use href="#snowflake" transform="translate(270 266) scale(.42)" opacity=".72"/>
+</svg>

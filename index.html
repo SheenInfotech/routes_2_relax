@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-season="winter">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,13 +14,13 @@
   <meta property="og:title" content="Routes 2 Relax — Kashmir, at your own pace">
   <meta property="og:description" content="Explore Kashmir with Routes 2 Relax: a 4-night, 5-day couple tour covering Sonmarg, Gulmarg, Pahalgam and Srinagar for ₹35,000.">
   <meta property="og:url" content="https://routes2relax.com/">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=80">
-  <meta property="og:image:alt" content="Mountain scenery in Kashmir">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=80">
+  <meta property="og:image:alt" content="Snow-covered mountains in Gulmarg, Kashmir">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Routes 2 Relax — Kashmir, at your own pace">
   <meta name="twitter:description" content="Explore Kashmir with Routes 2 Relax: a 4-night, 5-day couple tour covering Sonmarg, Gulmarg, Pahalgam and Srinagar for ₹35,000.">
-  <meta name="twitter:image" content="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=80">
-  <meta name="twitter:image:alt" content="Mountain scenery in Kashmir">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=80">
+  <meta name="twitter:image:alt" content="Snow-covered mountains in Gulmarg, Kashmir">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -28,7 +28,7 @@
       "name": "Routes 2 Relax",
       "url": "https://routes2relax.com/",
       "logo": "https://routes2relax.com/assets/images/brand-mark.png",
-      "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&h=630&q=80",
+      "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&h=630&q=80",
       "telephone": "+91 95962 61463",
       "email": "routestorelax@gmail.com",
       "address": {
@@ -52,7 +52,6 @@
   </script>
   <link rel="preconnect" href="https://images.unsplash.com">
   <link rel="preconnect" href="https://www.googletagmanager.com">
-  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&amp;fit=crop&amp;w=1600&amp;q=75" fetchpriority="high">
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -69,6 +68,8 @@
   <link rel="stylesheet" href="assets/css/boxicons.css">
   <link rel="stylesheet" href="assets/css/index.css">
   <link rel="stylesheet" href="assets/css/modern-ui.css">
+  <link rel="stylesheet" href="assets/css/seasonal-theme.css">
+  <script src="assets/js/seasonal-theme.js"></script>
 </head>
 <body>
   <div class="announcement">A little more wonder, a little less planning. <span>Your Kashmir escape starts here.</span></div>
@@ -94,7 +95,7 @@
 
   <section class="offer-marquee" id="offer-marquee" aria-label="Current limited-time offers" hidden>
     <span class="offer-marquee__label">Limited-time offers</span>
-    <div class="offer-marquee__viewport">
+    <div class="offer-marquee__viewport" tabindex="0" aria-label="Offer ticker">
       <div class="offer-marquee__track" id="offer-marquee-track" aria-live="off">
         <div class="offer-marquee__content" id="offer-marquee-content" role="list"></div>
         <div class="offer-marquee__content" id="offer-marquee-duplicate" aria-hidden="true"></div>
@@ -108,6 +109,8 @@
 
   <main>
     <section class="hero" id="home">
+      <div class="hero-snow" aria-hidden="true"></div>
+      <div class="hero-leaves" aria-hidden="true"></div>
       <div class="wrap">
         <div class="hero-content">
           <p class="eyebrow">The mountains are calling</p>
@@ -399,7 +402,7 @@
           <a class="icon-link" href="https://www.youtube.com/Routes2Relax" target="_blank" rel="noopener noreferrer" aria-label="Watch Routes 2 Relax on YouTube"><i class="bx bxl-youtube bx-ui-icon social-icon" aria-hidden="true"></i>YouTube</a>
         </div>
       </div>
-      <div class="footer-bottom"><span>© <span id="year"></span> Routes 2 Relax. All rights reserved. · v1.0.0</span><span>Made for the long way round.</span></div>
+      <div class="footer-bottom"><span>© <span id="year"></span> Routes 2 Relax. All rights reserved. · v1.0.1</span><span>Made for the long way round.</span></div>
     </div>
   </footer>
 

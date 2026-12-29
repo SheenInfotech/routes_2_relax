@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-season="winter">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -23,7 +23,6 @@
   <meta name="twitter:image:alt" content="Mountain scenery in Kashmir">
   <link rel="preconnect" href="https://images.unsplash.com">
   <link rel="preconnect" href="https://www.googletagmanager.com">
-  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&amp;fit=crop&amp;w=1600&amp;q=75" fetchpriority="high">
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -40,6 +39,8 @@
   <link rel="stylesheet" href="assets/css/boxicons.css">
   <link rel="stylesheet" href="assets/css/about.css">
   <link rel="stylesheet" href="assets/css/modern-ui.css">
+  <link rel="stylesheet" href="assets/css/seasonal-theme.css">
+  <script src="assets/js/seasonal-theme.js"></script>
 </head>
 <body>
   <div class="announcement">A little more wonder, a little less planning. <strong>Your Kashmir escape starts here.</strong></div>
@@ -58,6 +59,8 @@
   </header>
   <main>
     <section class="hero">
+      <div class="hero-snow" aria-hidden="true"></div>
+      <div class="hero-leaves" aria-hidden="true"></div>
       <div class="wrap">
         <p class="eyebrow">A local welcome to Kashmir</p>
         <h1>Travel well. Take the valley home with you.</h1>
@@ -116,7 +119,7 @@
         <a class="icon-link" href="https://www.facebook.com/Routes2Relax" target="_blank" rel="noopener noreferrer" aria-label="Follow Routes 2 Relax on Facebook"><i class="bx bxl-facebook-circle bx-ui-icon social-icon" aria-hidden="true"></i>Facebook</a>
         <a class="icon-link" href="https://www.youtube.com/Routes2Relax" target="_blank" rel="noopener noreferrer" aria-label="Watch Routes 2 Relax on YouTube"><i class="bx bxl-youtube bx-ui-icon social-icon" aria-hidden="true"></i>YouTube</a>
       </nav>
-      <span>© <span id="year"></span> Routes 2 Relax. All rights reserved. · v1.0.0</span>
+      <span>© <span id="year"></span> Routes 2 Relax. All rights reserved. · v1.0.1</span>
     </div>
   </footer>
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>

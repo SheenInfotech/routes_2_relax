@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <g id="chinar-leaf" fill="currentColor" stroke="#754128" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+      <path d="M159 238c-10-19-22-29-39-36-17 8-34 2-38-17-21 7-35-3-31-23-23 2-34-12-24-30-20-10-24-26-8-39-14-17-11-34 11-42-5-21 7-34 30-28 3-23 18-31 38-18 9-21 25-26 40-7 14-17 30-15 39 5 21-8 36 1 36 24 22-1 35 13 27 33 20 7 28 24 12 41 13 18 7 34-15 39-2 22-18 32-38 20-10 18-24 26-40 18Z"/>
+      <path d="M159 277c2-42 2-80 0-119m0 43-48-36m48 15 50-38m-50 13-1-63m1 42-37-40m37 22 42-39m-42 81-47 10m47-10 48 8" fill="none" stroke="#754128" stroke-width="5"/>
+    </g>
+  </defs>
+  <use href="#chinar-leaf" transform="translate(20 16) rotate(-16) scale(.075)" color="#c64b31" opacity=".85"/>
+  <use href="#chinar-leaf" transform="translate(104 55) rotate(20) scale(.095)" color="#d47c35" opacity=".78"/>
+  <use href="#chinar-leaf" transform="translate(234 20) rotate(-8) scale(.08)" color="#a8322b" opacity=".82"/>
+  <use href="#chinar-leaf" transform="translate(184 148) rotate(14) scale(.09)" color="#d5a13b" opacity=".8"/>
+  <use href="#chinar-leaf" transform="translate(35 222) rotate(12) scale(.085)" color="#bd4630" opacity=".76"/>
+  <use href="#chinar-leaf" transform="translate(263 257) rotate(-22) scale(.09)" color="#d47c35" opacity=".8"/>
+</svg>
